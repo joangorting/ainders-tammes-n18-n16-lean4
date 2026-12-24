@@ -1,0 +1,237 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "Machine-Checked Tammes Upper Bounds of 49.985 deg for 18 Points and 53.131 deg for 16 Points via Three-Point Semidefinite Programming in Lean 4"
+  description: >-
+    Self-contained Lean 4.36.0 and Mathlib v4.36.0 formalization by Anders
+    Houlberg (Ainders Math Lab, Copenhagen) proving from first principles the
+    three-point Bachoc-Vallentin semidefinite programming upper bound theorem
+    on S^2 (via an explicit orthonormal tangent frame and algebraic Legendre
+    addition theorem, with no external harmonic-analysis axioms) and certifying
+    two unconditional, zero-hypothesis machine-checked upper bounds on the
+    Tammes spherical packing problem: (1) Flagship N = 18 (noting the
+    unrefereed Dec 20, 2026 computer-assisted / partially Lean-verified
+    exact-optimality claim by Jacob Budnitz awaiting independent review, as
+    well as an accompanying idealized 18-transducer equal-aperture spherical
+    acoustic array analysis motivated in driver count by active beamforming
+    loudspeakers such as Bang & Olufsen's faceted multi-way Beolab 90,
+    implying no corporate endorsement): every 18-point configuration on S^2 has
+    a distinct pair with inner product strictly greater than 643/1000 = 0.643,
+    hence minimum spherical separation strictly less than 49.985 deg
+    (arccos(643/1000) approx 49.98411 deg < 50 deg), which to our knowledge
+    as of December 24, 2026 is the first publicly documented unconditional
+    Lean 4 proof of a Tammes upper bound below 50 deg for 18 points and
+    strictly improves upon Robinson (1961, 50.68095 deg), prior unconditional
+    Lean 4 records (yuiseki, 50.6542 deg), Katsutoshi Hashimoto (Dec 2026,
+    50.21937 deg), and Hai Xia's degree-14 three-point SDP dataset (Dec 16,
+    2026, c = 0.64246, 50.0245 deg); and
+    (2) Companion N = 16 (unconditional bound with zero external hypotheses,
+    noting unrefereed conditional exact-solution claims by Kamil Kepinski and
+    John Michael Uy in Oct-Nov 2026): every 16-point configuration on S^2 has a
+    distinct pair with inner product strictly greater than 3/5 = 0.6, hence
+    minimum spherical separation strictly less than 53.131 deg (arccos(3/5)
+    approx 53.13010 deg), strictly improving upon Bachoc-Vallentin (JAMS 2008,
+    53.27 deg), Katsutoshi Hashimoto's rational SDP bound (Dec 2026,
+    53.22244 deg), and prior unconditional Lean 4 records (pinetail-a,
+    54.35228 deg). Certificates are synthesized offline via S_3-reduced
+    degree-16 (N=18) and degree-12 (N=16) three-point harmonic SDP with
+    affine-scaling refinement, exact gcd cancellation, and pure-Nat
+    sign-magnitude Kronecker verification inside Lean's kernel (decide +kernel).
+    Zero sorry in Solution, zero native_decide, zero Float, standard axioms
+    [propext, Classical.choice, Quot.sound] only, checked across three
+    independent kernel implementations (Lean default kernel, nanoda_bin,
+    con-ron --verified), fresh Lean kernel replay (leanchecker --fresh), and
+    local lake comparator (run with --inadvisably-no-sandbox and enable_nanoda
+    omitted because nanoda_bin and con-ron are invoked directly on the
+    identical exported solution.ndjson).
+  authors:
+    - "Anders Houlberg"
+  license: "MIT"
+  responsible_maintainers:
+    - "Anders Houlberg"
+
+classification:
+  arxiv:
+    - "math.MG"
+    - "math.OC"
+    - "cs.LO"
+  msc2020:
+    - "52C17"
+    - "90C22"
+    - "68V20"
+
+sources:
+  - title: "Machine-Checked Tammes Upper Bounds of 49.985 deg for 18 Points and 53.131 deg for 16 Points via Three-Point Semidefinite Programming in Lean 4"
+    authors:
+      - "Anders Houlberg"
+    id: "tammes-n18-n16-bv-sdp-lean4"
+    type: "original-proof"
+    location: "https://orcid.org/0009-0001-5943-3957"
+    relationship: "other"
+    author_endorsement: "participated"
+    note: >-
+      Original machine-checked mathematical results presented directly by this
+      Lean 4.36.0 formalization and its companion manuscript, together with an
+      idealized 18-transducer equal-aperture spherical acoustic array analysis
+      (motivated in driver count by active beamforming loudspeakers such as
+      Bang & Olufsen's faceted multi-way Beolab 90; implies no corporate
+      endorsement).
+  - title: "New upper bounds for kissing numbers from semidefinite programming"
+    authors:
+      - "Christine Bachoc"
+      - "Frank Vallentin"
+    id: "10.1090/S0894-0347-07-00589-9"
+    type: "paper"
+    location: "https://doi.org/10.1090/S0894-0347-07-00589-9"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      J. Amer. Math. Soc. 21 (2008), 909-924; foundational three-point
+      semidefinite programming bound for spherical codes (Table 5.3 gives
+      theta_16 <= 53.27 deg).
+  - title: "Semidefinite programming, multivariate orthogonal polynomials, and codes in spherical caps"
+    authors:
+      - "Christine Bachoc"
+      - "Frank Vallentin"
+    id: "10.1016/j.ejc.2008.07.017"
+    type: "paper"
+    location: "https://doi.org/10.1016/j.ejc.2008.07.017"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      European J. Combin. 30 (2009), 625-637; semidefinite programming and
+      multivariate orthogonal polynomials for spherical codes.
+  - title: "High-Accuracy Semidefinite Programming Bounds for Kissing Numbers"
+    authors:
+      - "Hans Mittelmann"
+      - "Frank Vallentin"
+    id: "10.1080/10586458.2010.10129070"
+    type: "paper"
+    location: "https://doi.org/10.1080/10586458.2010.10129070"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Exp. Math. 19 (2010), 175-179; high-precision three-point SDP bounds.
+  - title: "Algebraic Positivity, Arnoldi-Fekete Conditioning, and Denominator-Bounded Rational Semidefinite Certificates for Spherical Codes and Kissing Numbers"
+    authors:
+      - "Katsutoshi Hashimoto"
+    id: "10.5281/zenodo.24815980"
+    type: "preprint"
+    location: "https://doi.org/10.5281/zenodo.24815980"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Unrefereed preprint (Dec 4, 2026); degree-12 rational SDP upper bounds
+      for N=16 (< 53.22244 deg) and N=18 (< 50.21937 deg).
+  - title: "Research notes on twenty-five new bounds and exact values: certificates and commitments"
+    authors:
+      - "Hai Xia"
+    id: "10.5281/zenodo.25289780"
+    type: "other"
+    location: "https://doi.org/10.5281/zenodo.25289780"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Unrefereed Zenodo dataset of exact SDP certificates (Dec 16, 2026;
+      c = 0.64246, d=14, < 50.0245 deg, superseding the earlier 50.25999 deg
+      Leaps in Bounds certificate).
+  - title: "The Tammes Problem for Eighteen Points"
+    authors:
+      - "Jacob Budnitz"
+    id: "https://github.com/budnitzjacob-design/portfolio/blob/main/manuscripts/tammes-18.pdf"
+    type: "preprint"
+    location: "https://github.com/budnitzjacob-design/portfolio/commit/d26f566e29b6adf15760738b45cad3cde92e39ec"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Unrefereed preprint (Dec 20, 2026) claiming exact optimality for N=18 at
+      approx 49.556655 deg via computer-assisted argument with partial Lean
+      verification awaiting independent review.
+  - title: "Geometry-Independent Directivity-White-Noise-Gain Ceilings for Spherical-Cap Acoustic Arrays via Exact Matrix-SOS Semidefinite Programming and Lean 4 Verification"
+    authors:
+      - "Anders Houlberg"
+    id: "10.5281/zenodo.25543971"
+    type: "preprint"
+    location: "https://doi.org/10.5281/zenodo.25543971"
+    relationship: "background"
+    author_endorsement: "participated"
+    note: >-
+      Unrefereed companion spherical acoustic array preprint (aiXiv 2612.08542)
+      establishing conditional Lean 4 18-sensor spherical-cap directivity-WNG
+      ceilings at ka in {1, 2, 4}.
+
+related_formalizations:
+  - id: "https://github.com/yuiseki/LeanTammesProblem"
+    relationship: "independent"
+    note: "Prior unconditional Lean 4 upper-bound record for N=18 (<= 50.6542 deg, Nov 2026, Palomar Registry)."
+  - id: "https://github.com/daniel-munro/leaps-in-bounds"
+    relationship: "independent"
+    note: "Tracks prior unconditional Lean 4 upper-bound record for N=16 (pinetail-a, <= 54.35228 deg, Dec 2026) and related spherical-code records."
+  - id: "https://github.com/ChironTheCentaur/rh-lab-tammes-7-8"
+    relationship: "independent"
+    note: "Independent Lean 4.36.0 formalization of three-point Bachoc-Vallentin SDP bounds on S^2 for N=7 and N=8 via decide +kernel (Dec 21, 2026)."
+
+automation:
+  methods:
+    - method: "agent"
+      framework: "AI-assisted Lean 4 formalization workflow"
+      tool_setup: >-
+        Human-directed Lean 4.36.0 proof engineering and offline numerical SDP
+        certificate synthesis (untrusted; mathematical soundness rests solely
+        on Lean 4.36.0 and independent kernel checking of the frozen
+        certificates).
+  notes: >-
+    Directed, supervised, and maintained by Anders Houlberg (ORCID
+    0009-0001-5943-3957, Ainders Math Lab, Copenhagen). Verified via Lean
+    4.36.0 (lake --wfail build Solution TammesBV), leanchecker --fresh -v Solution,
+    nanoda_bin, con-ron --verified --jobs=2, and local lake comparator
+    (--inadvisably-no-sandbox).
+
+status:
+  scope: "Complete machine-checked proofs of four main theorems (cosine and angular degree upper bounds for Tammes N=18 and N=16) plus complete first-principles Bachoc-Vallentin 3-point SDP theory on S^2."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    - declaration: "TammesBV.tammes18_upper_bound_cos"
+      file: "TammesBV/Cert18.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "TammesBV.tammes18_upper_bound_deg"
+      file: "TammesBV/Cert18.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "TammesBV.tammes16_upper_bound_cos"
+      file: "TammesBV/Cert16.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "TammesBV.tammes16_upper_bound_deg"
+      file: "TammesBV/Cert16.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+
+review:
+  status: "pending"
+  reviewers: []
+  notes: >-
+    No external human peer review has been performed yet.
+
+alignment:
+  namespace: "TammesBV"
+  statements:
+    - source_label: "Theorem 1 (Tammes N=18 Cosine Bound)"
+      declaration: "TammesBV.tammes18_upper_bound_cos"
+    - source_label: "Theorem 1 (Tammes N=18 Angular Bound < 49.985 deg < 50 deg)"
+      declaration: "TammesBV.tammes18_upper_bound_deg"
+    - source_label: "Theorem 2 (Tammes N=16 Cosine Bound)"
+      declaration: "TammesBV.tammes16_upper_bound_cos"
+    - source_label: "Theorem 2 (Tammes N=16 Angular Bound < 53.131 deg)"
+      declaration: "TammesBV.tammes16_upper_bound_deg"

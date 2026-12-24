@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TammesBV.tammes18_upper_bound_cos",
+    "TammesBV.tammes18_upper_bound_deg",
+    "TammesBV.tammes16_upper_bound_cos",
+    "TammesBV.tammes16_upper_bound_deg"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

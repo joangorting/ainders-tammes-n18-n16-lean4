@@ -1,0 +1,116 @@
+{
+  "tammes_18": {
+    "c_cert_exact": "643/1000",
+    "theta_upper_arccos_deg_approx6": 49.984113,
+    "theta_upper_lean_deg": 49.985,
+    "theta_lower_tg_deg_floor6": 49.556654,
+    "bracket_width_exact_deg_ceil": 0.4275,
+    "relative_bracket_exact_pct_ceil": 0.863,
+    "bracket_width_lean_deg_ceil": 0.4284,
+    "relative_bracket_lean_pct_ceil": 0.865,
+    "chord_over_R_upper_ceil5": 0.84499,
+    "chord_over_R_lower_floor5": 0.83821,
+    "max_inscribed_cap_radius_over_R_ceil5": 0.4225,
+    "max_tangent_disc_radius_over_R_ceil5": 0.46614,
+    "cap_packing_density_upper_pct_ceil3": 84.271,
+    "cap_packing_density_lower_pct_floor3": 82.857,
+    "ka_halfwave_chord_lb_floor4": 3.7179,
+    "ka_halfwave_geo_lb_lean_floor4": 3.601,
+    "ka_halfwave_geo_lb_exact_floor4": 3.6011,
+    "sh_order_dim_count_max_L": 3,
+    "companion_layout_theta_min_deg": 49.42,
+    "companion_layout_chord_over_R": 0.836051,
+    "companion_layout_ka_chord": 3.7577
+  },
+  "tammes_16": {
+    "c_cert_exact": "3/5",
+    "theta_upper_arccos_deg_approx6": 53.130102,
+    "theta_upper_lean_deg": 53.131,
+    "theta_lower_known_deg_floor6": 52.244395,
+    "bracket_width_exact_deg_ceil": 0.8858,
+    "relative_bracket_exact_pct_ceil": 1.696,
+    "bracket_width_lean_deg_ceil": 0.8867,
+    "relative_bracket_lean_pct_ceil": 1.698
+  },
+  "physical_radii": [
+    {
+      "R_m": 0.15,
+      "max_min_chord_m_approx6": 0.126748,
+      "max_min_chord_cm_ceil": 12.68,
+      "f_ka1_Hz": 363.9,
+      "f_ka2_Hz": 727.9,
+      "f_ka4_Hz": 1455.7,
+      "f_halfwave_chord_lb_Hz_floor": 1353.0
+    },
+    {
+      "R_m": 0.25,
+      "max_min_chord_m_approx6": 0.211246,
+      "max_min_chord_cm_ceil": 21.13,
+      "f_ka1_Hz": 218.4,
+      "f_ka2_Hz": 436.7,
+      "f_ka4_Hz": 873.4,
+      "f_halfwave_chord_lb_Hz_floor": 811.8
+    },
+    {
+      "R_m": 0.3,
+      "max_min_chord_m_approx6": 0.253496,
+      "max_min_chord_cm_ceil": 25.35,
+      "f_ka1_Hz": 182.0,
+      "f_ka2_Hz": 363.9,
+      "f_ka4_Hz": 727.9,
+      "f_halfwave_chord_lb_Hz_floor": 676.5
+    },
+    {
+      "R_m": 0.35,
+      "max_min_chord_m_approx6": 0.295745,
+      "max_min_chord_cm_ceil": 29.58,
+      "f_ka1_Hz": 156.0,
+      "f_ka2_Hz": 311.9,
+      "f_ka4_Hz": 623.9,
+      "f_halfwave_chord_lb_Hz_floor": 579.8
+    }
+  ],
+  "companion_18driver_ceilings": [
+    {
+      "regime": "open_180_ka1_N18_g4",
+      "baffle": "Open",
+      "ka": 1,
+      "DI_ceiling_exact_rat_dB": 9.0083,
+      "DI_single_axis_dB": 9.0007,
+      "DI_tammes18_mean_100dir_dB": 8.227,
+      "gap_to_certified_ceiling_dB": 0.78,
+      "gap_single_axis_to_mean_dB": 0.774
+    },
+    {
+      "regime": "open_180_ka2_N18_g4",
+      "baffle": "Open",
+      "ka": 2,
+      "DI_ceiling_exact_rat_dB": 12.2051,
+      "DI_ceiling_lean_cond_dB": 12.206,
+      "DI_single_axis_dB": 12.1836,
+      "DI_tammes18_mean_100dir_dB": 11.855,
+      "gap_to_certified_ceiling_dB": 0.35,
+      "gap_single_axis_to_mean_dB": 0.329
+    },
+    {
+      "regime": "rigid_180_ka2_N18_g4",
+      "baffle": "Rigid",
+      "ka": 2,
+      "DI_ceiling_exact_rat_dB": 13.3947,
+      "DI_single_axis_dB": 13.3781,
+      "DI_tammes18_mean_100dir_dB": 12.489,
+      "gap_to_certified_ceiling_dB": 0.91,
+      "gap_single_axis_to_mean_dB": 0.889
+    },
+    {
+      "regime": "open_180_ka4_N18_g4",
+      "baffle": "Open",
+      "ka": 4,
+      "DI_ceiling_exact_rat_dB": 16.4446,
+      "DI_single_axis_dB": 16.0902,
+      "DI_tammes18_mean_100dir_dB": 12.554,
+      "gap_to_certified_ceiling_dB": 3.89,
+      "gap_single_axis_to_mean_dB": 3.536
+    }
+  ]
+}

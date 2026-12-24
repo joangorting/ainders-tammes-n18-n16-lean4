@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization or its certificates, please cite it as below."
+title: "Machine-Checked Tammes Upper Bounds of 49.985 deg for 18 Points and 53.131 deg for 16 Points via Three-Point Semidefinite Programming in Lean 4"
+version: "0.1.0"
+date-released: "2026-12-24"
+license: "MIT"
+authors:
+  - family-names: "Houlberg"
+    given-names: "Anders"
+    affiliation: "Ainders Math Lab, Copenhagen, Denmark"
+    orcid: "https://orcid.org/0009-0001-5943-3957"

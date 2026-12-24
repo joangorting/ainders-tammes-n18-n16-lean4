@@ -1,0 +1,28 @@
+name = "tammes_bv_lean4"
+version = "0.1.0"
+description = "Lean 4.36.0 machine-checked three-point Bachoc-Vallentin SDP upper bounds for the Tammes problem on S^2 (N = 18 and N = 16)"
+license = "MIT"
+keywords = ["math", "discrete-geometry", "spherical-codes", "tammes-problem", "semidefinite-programming"]
+defaultTargets = ["TammesBV", "Solution"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "TammesBV"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

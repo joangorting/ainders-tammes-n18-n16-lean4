@@ -1,0 +1,36 @@
+{
+  "record_kinds": {
+    "inductive": 732,
+    "constructors": 813,
+    "recursors": 734,
+    "quot": 4,
+    "def": 7032,
+    "thm": 22106,
+    "axiom": 3,
+    "opaque": 2
+  },
+  "con_ron_base_decls": 29875,
+  "nanoda_extra_items": 1551,
+  "nanoda_total_checked": 31426,
+  "source_lemmas_total": 596,
+  "source_lemmas_excluded_from_export_count": 15,
+  "source_lemmas_excluded_from_export": [
+    "TammesBV.assocPoly_zero",
+    "TammesBV.bv_three_point_bound",
+    "TammesBV.dot3_le_one",
+    "TammesBV.dot3_self_nonneg",
+    "TammesBV.ev1_chebPoly1",
+    "TammesBV.ev1_legPolyFact",
+    "TammesBV.eval_legPoly",
+    "TammesBV.iterate_deriv_add",
+    "TammesBV.norm2At_nonneg",
+    "TammesBV.norm3At2_nonneg",
+    "TammesBV.norm3_nonneg",
+    "TammesBV.snToZ_chebTSN",
+    "TammesBV.snToZ_chebTSN_go",
+    "TammesBV.snToZ_zero",
+    "TammesBV.symGrid_bounds"
+  ],
+  "host_memsize_bytes": 68719476736,
+  "host_memsize_gib": 64.0
+}
